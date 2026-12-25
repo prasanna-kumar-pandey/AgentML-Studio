@@ -1,5 +1,7 @@
 <div align="center">
 
+![AgentML Studio cover: the AutoML screen beside its six agents](docs/cover.png)
+
 # 🤖 AgentML Studio
 
 ### Autonomous Multi-Agent AutoML + Agentic RAG, powered by LLMs
@@ -233,7 +235,7 @@ The tests cover tool-schema generation, the multi-step ReAct loop, and provider 
 
 ## 👤 Author
 
-**Prasanna Kumar Pandey**, NIT Kurukshetra
+**Prasanna Kumar Pandey**, NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
 
 ## 📄 License
 
