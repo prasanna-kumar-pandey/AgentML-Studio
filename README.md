@@ -99,7 +99,7 @@ flowchart LR
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/prasanna6110/agentml-studio.git
+git clone https://github.com/prasanna-kumar-pandey/agentml-studio.git
 cd agentml-studio
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install torch --index-url https://download.pytorch.org/whl/cpu
@@ -235,7 +235,7 @@ The tests cover tool-schema generation, the multi-step ReAct loop, and provider 
 
 ## 👤 Author
 
-**Prasanna Kumar Pandey**, PhD Scholar (Electrical Engineering, Artificial Neural Networks), NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
+**Prasanna Kumar Pandey**, PhD Scholar (Electrical Engineering, Artificial Neural Networks), NIT Kurukshetra · GitHub: [@prasanna-kumar-pandey](https://github.com/prasanna-kumar-pandey) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
 
 ## 📄 License
 
